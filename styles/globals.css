@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 17 24 39;
+  --muted: 107 114 128;
+  --card: 255 255 255;
+}
+
+body {
+  @apply bg-white text-gray-900;
+}
+
+.card {
+  @apply rounded-2xl border border-gray-200 bg-white shadow-sm;
+}
+.card-header {
+  @apply px-4 pt-4;
+}
+.card-title {
+  @apply text-base font-semibold;
+}
+.card-content {
+  @apply px-4 pb-4;
+}
+.btn {
+  @apply inline-flex items-center rounded-xl px-3 py-2 text-sm font-medium border border-gray-300 bg-white hover:bg-gray-50;
+}
+.btn-primary {
+  @apply bg-gray-900 text-white border-gray-900 hover:bg-black;
+}
+.input, .select {
+  @apply w-full rounded-xl border border-gray-300 px-3 py-2 text-sm;
+}
+.badge {
+  @apply inline-flex items-center rounded-full bg-gray-100 px-2 py-0.5 text-xs font-medium;
+}
